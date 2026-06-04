@@ -50,6 +50,7 @@
     justify-content: center;
   }
   &__act-button {
+    font-size: clamp(12px, 0.15vw + 11px, 15px);
     padding: 7px 26px;
     border-radius: 9999px;
     background-color: white;

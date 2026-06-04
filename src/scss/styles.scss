@@ -11,7 +11,7 @@
 
 body {
   font-family: $font-primary;
-  font-size: 12px;
+  font-size: clamp(14px, 0.2vw + 13px, 18px);
   color: white;
   background-color: $gray-bg-color;
 }
