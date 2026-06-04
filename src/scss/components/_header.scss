@@ -1,0 +1,59 @@
+@use "../abstracts/variables" as *;
+
+.header {
+  background-color: $dark-bg-color;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 32px;
+
+  font-weight: bold;
+
+  &__nav-list {
+    display: flex;
+    gap: 67px;
+  }
+
+  &__link {
+    position: relative;
+    text-transform: uppercase;
+
+    &::after {
+      content: "";
+      position: absolute;
+      right: -14px;
+      top: 50%;
+      translate: 0 -50%;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background-color: white;
+      opacity: 0;
+      transition: opacity 0.2s;
+    }
+
+    &:hover::after {
+      opacity: 1;
+    }
+  }
+  &__actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: 39px;
+  }
+
+  &__burger {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  &__act-button {
+    padding: 7px 26px;
+    border-radius: 9999px;
+    background-color: white;
+    color: black;
+    text-transform: uppercase;
+  }
+}
